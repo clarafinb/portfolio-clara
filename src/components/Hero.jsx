@@ -171,7 +171,7 @@ export default function Hero() {
           <div className="fade-up-1 inline-flex items-center gap-[14px] mb-8">
             <span className="w-10 h-px bg-gold inline-block" />
             <span className="font-mono text-xs font-medium tracking-[0.18em] uppercase text-gold">
-              System Analyst · Project Lead
+              System Analyst
             </span>
           </div>
 

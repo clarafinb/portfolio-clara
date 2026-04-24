@@ -39,9 +39,9 @@ export default function Navbar() {
                 className="text-sm text-mist relative py-1 transition-colors duration-200 hover:text-c-white"
               >{l.label}</a>
             ))}
-            <a href="#contact"
+            {/* <a href="#contact"
               className="border border-gold text-gold py-[10px] px-5 rounded-sm text-[13px] font-mono tracking-[0.08em] transition-all duration-[250ms] hover:bg-gold hover:text-navy"
-            >Hire Me →</a>
+            >Hire Me →</a> */}
           </div>
 
           <button className="flex md:hidden flex-col justify-center gap-1 w-8 h-8" onClick={() => setOpen(!open)} aria-label="Menu">
