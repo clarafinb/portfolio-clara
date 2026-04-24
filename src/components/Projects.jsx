@@ -48,7 +48,7 @@ export default function Projects() {
     <section id="projects" className="py-[120px] bg-[#091326]">
       <div className="max-w-[1280px] mx-auto px-12">
         <div className="reveal mb-14 max-w-[720px]">
-          <span className="font-mono text-xs tracking-[0.18em] uppercase text-gold inline-block mb-4">Project Portfolio</span>
+          <span className="font-mono text-md tracking-[0.18em] uppercase text-gold inline-block mb-4">Project Portfolio</span>
           <h2 className="font-display font-semibold text-clamp-h2 text-c-white mb-4">Enterprise Systems for Pelindo Group.</h2>
           <p className="text-mist text-[17px]">Six projects I led as System Analyst — each card emphasizes analysis deliverables, not just a tech stack.</p>
         </div>

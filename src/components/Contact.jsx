@@ -35,15 +35,14 @@ export default function Contact() {
       <div className="max-w-[1280px] mx-auto px-12 relative z-[2]">
         <div className="grid grid-cols-[repeat(auto-fit,minmax(min(100%,380px),1fr))] gap-[72px] items-start">
           <div className="reveal">
-            <span className="font-mono text-xs tracking-[0.18em] uppercase text-gold">Let's Talk</span>
+            <span className="font-mono text-md tracking-[0.18em] uppercase text-gold">Let's Talk</span>
             <h2 className="font-display font-semibold text-clamp-h2 text-c-white mt-4 mb-5">
               Discuss Your Project.
             </h2>
             <p className="text-mist text-base mb-8 max-w-[420px]">
               Open to opportunities as a{" "}
               <strong className="text-c-white">System Analyst</strong>, IT
-              Project Manager, Business Analyst, or Solution Architect —
-              especially in logistics, supply chain, and port systems.
+              Project Manager or Business Analyst
             </p>
             <div className="flex flex-col gap-[14px] mb-8">
               {contactInfo.map((c) => (
@@ -51,8 +50,8 @@ export default function Contact() {
               ))}
             </div>
             <div className="flex gap-[10px] font-mono text-xs text-foam">
-              <span className="py-1.5 px-3 border border-wave/25 rounded-sm">🇬🇧 English</span>
-              <span className="py-1.5 px-3 border border-wave/25 rounded-sm">🇮🇩 Bahasa Indonesia</span>
+              <span className="py-1.5 px-3 border border-wave/25 rounded-sm">English</span>
+              <span className="py-1.5 px-3 border border-wave/25 rounded-sm">Bahasa Indonesia</span>
             </div>
           </div>
 

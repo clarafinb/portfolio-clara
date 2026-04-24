@@ -1,7 +1,7 @@
 import { useState } from 'react'
 
 const steps = [
-  { num:'01', title:'Requirement Gathering', desc:'Stakeholder interviews, business process analysis, and user requirement mapping.', output:'BRD · User Story · Requirement List', tools:'Interview · Workshop · Figma Whiteboard' },
+  { num:'01', title:'Requirement Gathering', desc:'Stakeholder interviews, business process analysis and user requirement mapping.', output:'BRD · User Story · Requirement List', tools:'Interview · Workshop · Figma Whiteboard' },
   { num:'02', title:'System Architecture', desc:'Design the system architecture, tech stack decisions, and database schema.', output:'Architecture Diagram · Tech Stack · DB Schema', tools:'draw.io · Oracle · MySQL' },
   { num:'03', title:'Technical Documentation', desc:'ERD, DFD, Use Case, Sequence Diagram, Flowchart, and full System Documentation.', output:'ERD · DFD · Use Case · Sequence Diagram · System Doc', tools:'draw.io · Lucidchart · Confluence' },
   { num:'04', title:'Dev Coordination', desc:'Build the task list, assign to developers, run code reviews, and monitor team progress.', output:'Task List · Code Review · Sprint Report', tools:'Git/GitHub · Jira · Postman' },
@@ -14,7 +14,7 @@ export default function Process() {
     <section id="process" className="py-[120px] bg-[#091326] border-t border-wave/10 border-b">
       <div className="max-w-[1280px] mx-auto px-12">
         <div className="reveal mb-14 max-w-[720px]">
-          <span className="font-mono text-xs tracking-[0.18em] uppercase text-gold inline-block mb-4">Methodology</span>
+          <span className="font-mono text-md tracking-[0.18em] uppercase text-gold inline-block mb-4">Methodology</span>
           <h2 className="font-display font-semibold text-clamp-h2 text-c-white mb-4">Five Stages from Requirement to Deployment.</h2>
           <p className="text-mist text-[17px]">How a System Analyst works — hover each stage to see the concrete deliverables and tools.</p>
         </div>

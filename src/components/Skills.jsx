@@ -27,10 +27,10 @@ export default function Skills() {
   return (
     <section id="skills" className="py-[120px] bg-navy">
       <div className="max-w-[1280px] mx-auto px-12">
-        <div className="reveal mb-14 max-w-[720px]">
-          <span className="font-mono text-xs tracking-[0.18em] uppercase text-gold inline-block mb-4">Expertise</span>
+        <div className="reveal mb-10 max-w-[720px]">
+          <span className="font-mono text-md tracking-[0.18em] uppercase text-gold inline-block mb-4">Expertise</span>
           <h2 className="font-display font-semibold text-clamp-h2 text-c-white mb-4">From Analysis to Execution.</h2>
-          <p className="text-mist text-[17px]">My core expertise is system analysis and project leadership. The technical stack is a supporting cast — not the headline.</p>
+          {/* <p className="text-mist text-[17px]">My core expertise is system analysis and project leadership. The technical stack is a supporting cast — not the headline.</p> */}
         </div>
 
         <div ref={sectionRef} className="reveal relative rounded mb-8 px-12 pt-12 pb-11 shadow-[0_20px_60px_-30px_rgba(212,168,83,0.35)] border-[1.5px] border-gold bg-gradient-to-b from-[#102e52] to-[#0b2240]">
@@ -41,7 +41,7 @@ export default function Skills() {
             <div className="font-display font-bold text-[26px] text-c-white">
               System Analysis <span className="text-gold">&</span> Project Management
             </div>
-            <span className="font-mono text-xs tracking-[0.18em] uppercase text-gold">// Core Competency</span>
+            {/* <span className="font-mono text-xs tracking-[0.18em] uppercase text-gold">// Core Competency</span> */}
           </div>
           <p className="text-mist text-[15px] max-w-[640px] mb-7">Core competencies as a System Analyst and Project Lead — mapping requirements, designing systems, leading teams, and validating results.</p>
           <div className="flex flex-wrap gap-[10px]">

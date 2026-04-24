@@ -9,10 +9,10 @@ export default function Experience() {
   return (
     <section id="experience" className="py-[120px] bg-navy">
       <div className="max-w-[1280px] mx-auto px-12">
-        <div className="reveal mb-14 max-w-[720px]">
-          <span className="font-mono text-xs tracking-[0.18em] uppercase text-gold inline-block mb-4">Career Journey</span>
-          <h2 className="font-display font-semibold text-clamp-h2 text-c-white mb-4">Seven Years in the Pelindo Ecosystem.</h2>
-          <p className="text-mist text-[17px]">From Web Developer to System Analyst — a track record of growth in a single industry I understand deeply.</p>
+        <div className="reveal mb-3 max-w-[720px]">
+          <span className="font-mono text-md tracking-[0.18em] uppercase text-gold inline-block mb-4">Career Journey</span>
+          {/* <h2 className="font-display font-semibold text-clamp-h2 text-c-white mb-4">Seven Years in the Pelindo Ecosystem.</h2>
+          <p className="text-mist text-[17px]">From Web Developer to System Analyst — a track record of growth in a single industry I understand deeply.</p> */}
         </div>
         <div className="relative max-w-[920px] mx-auto">
           <div className="absolute left-6 top-2 bottom-2 w-px bg-gradient-to-b from-gold to-gold/20" />
