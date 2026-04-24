@@ -57,7 +57,7 @@ export default function About() {
               with Precision.
             </h2> */}
             <p className="text-mist text-lg max-w-[540px] mb-10 leading-relaxed">
-              I'm Clara Fin Badillah, a System Analyst based in Jakarta. I bridge the gap between complex business requirements and technical implementation, specializing in maritime logistics and port digital ecosystems.
+              I'm Clara Fin Badillah, a System Analyst based in Jakarta. I bridge the gap between complex business requirements and technical implementation.
             </p>
             <div className="flex gap-12 border-t border-wave/20 pt-10">
               <div>
@@ -146,7 +146,7 @@ export default function About() {
                 {/* Content */}
                 <div className={`w-full lg:w-[45%] pl-20 lg:pl-0 ${i % 2 === 0 ? 'lg:pr-16 text-left lg:text-right' : 'lg:pl-16 text-left'}`}>
                   <div className="mb-2">
-                    <span className="font-mono text-[10px] tracking-widest text-gold uppercase">{item.period}</span>
+                    <span className="font-mono text-[12px] tracking-widest text-gold uppercase">{item.period}</span>
                   </div>
                   <h4 className="font-display font-bold text-2xl text-c-white mb-1">{item.company}</h4>
                   <div className="font-mono text-sm text-signal mb-4 uppercase tracking-wider">{item.role}</div>
